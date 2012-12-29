@@ -74,5 +74,12 @@ With the sockets/plugs created, now it's time to connect them together so they d
  1. Drag the "output" socket atop of the dedicated laser DAC or soundcard socket. A line should connect the two.
  1. Drag the "libol" socket atop of the "output" socket. A line should connect the two.
 
+
+Now you can save this configuration so you can easily load it later:
+ 1. Click the "Save..." button
+
+And finally activate this configuration:
+ 1. Click the "Activate" button
+
 That's it! When you are done the results should look similar to these:
 ![qjackctl patchbay window populated](tbd)
