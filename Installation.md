@@ -14,7 +14,7 @@ The following are needed to get cmake to finish:
 
 The following are needed to allow everything to compile.. hmm looks like the cmake scripts should be updated to look for these dependencies:
 
-`sudo apt-get install libavformat-dev`
+`sudo apt-get install libavformat-dev libavdevice-dev`
 
 ### Download:
 
