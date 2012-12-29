@@ -38,9 +38,10 @@ _Note: If you get the message "Cannot lock down 82274202 byte memory area (Canno
 `cd build/output && ./output`
 * Launches the **simulator** application which displays in an opengl window what the laser display will roughly look like.
 `cd build/tools && ./simulator`
-* If you have a dedicated laser dac such as a Lasershark, connect the device and launch whatever host application is used to communicate with the hardware. If you are using a soundcard, you do not need to do anything yet. 
-
-`
-
+* If you have a dedicated laser dac such as a Lasershark
+  * connect the device and launch whatever host application is used to communicate with the hardware. 
+  * For simplicity's sake, set the driver to "dummy" if you don't need audio, otherwise select what sound system you plan to use (Generally ALSA).
+* If you are using a soundcard dac
+  * Make sure the Driver is set to whatever sound system you plan to use (Generally ALSA).
 
 `
