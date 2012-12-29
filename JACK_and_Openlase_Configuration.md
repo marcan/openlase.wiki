@@ -17,8 +17,30 @@ Click on the "Setup..." button.
 * The "Frames/Period" box is the number of "samples" to send per interval. If set too low, you may run out of samples. A value > 512 is a good idea, but will depend on your defined Sample rate.
 * The "Sample Rate" box should be set to the "Kpps" rate of your galvos. Typically you can cheat and and use higher values (e.g. with 20kpps galvos you can run 30 or even 48kpps rates, but you will have to shrink the output size of your display.
 * In the "Preset Name" box, enter a name for your openlase configuration.
-* When done, click the "Save" button and then click the "Ok" button.
+* When done, click the "Save" button and then click the "Ok" button to close the setup window.
 ![Configuration window](tbd)
 
-Click the start button for the JACK server now:
+Click the start button for the JACK server in the main qjackctl window now:
 ![qjackctl main window with server started](tbd)
+
+
+### How do I allow OpenLase applications to talk to each other via the JACK server.
+If you fired up OpenLase without assigning any connections, you were probably very disappointed with the lack of results! Before anything will talk to anything else you need to let the JACK server know what sockets to connect to what other sockets. Think of yourself as an operator at an old telephone exchange...
+
+The easiest way to do this is probably to first launch the applications you want to connect. This saves you the effort of having to type in some information later. Head to the openlase folder and run the following in different terminal windows:
+
+_Note: If you get the message "Cannot lock down 82274202 byte memory area (Cannot allocate memory)" you may need to add yourself to the audio group **THEN LOG OUT**. This can be done via the following in Mint/Ubuntu:_
+`sudo usermod -a -G audio <your username>` 
+
+* Launch an example, in this case the spinning cube. Anything that generates laser output content uses **libol** to include this example. 
+`cd build/examples && ./simple`
+* Launch the **output** application which allows you to modify the size, geometry, inversion, and laser power of displays.
+`cd build/output && ./output`
+* Launches the **simulator** application which displays in an opengl window what the laser display will roughly look like.
+`cd build/tools && ./simulator`
+* If you have a dedicated laser dac such as a Lasershark, connect the device and launch whatever host application is used to communicate with the hardware. If you are using a soundcard, you do not need to do anything yet. 
+
+`
+
+
+`
