@@ -10,18 +10,19 @@ After installation, launch it
 
 `qjackctl`
 
-The following window will be displayed
-![Main qjackctl window](tbd) 
+The following window will be displayed:
+
+![Main qjackctl window](http://macpod.net/stuff/openlase/images/qjack_main_stopped.png) 
 
 Click on the "Setup..." button. 
 * The "Frames/Period" box is the number of "samples" to send per interval. If set too low, you may run out of samples. A value > 512 is a good idea, but will depend on your defined Sample rate.
 * The "Sample Rate" box should be set to the "Kpps" rate of your galvos. Typically you can cheat and and use higher values (e.g. with 20kpps galvos you can run 30 or even 48kpps rates, but you will have to shrink the output size of your display.
 * In the "Preset Name" box, enter a name for your openlase configuration.
 * When done, click the "Save" button and then click the "Ok" button to close the setup window.
-![Configuration window](tbd)
 
-Click the start button for the JACK server in the main qjackctl window now:
-![qjackctl main window with server started](tbd)
+![Configuration window](http://macpod.net/stuff/openlase/images/qjackctl_setup_window_post_save.png)
+
+Click the start button for the JACK server in the main qjackctl window now.
 
 
 ### Enabling OpenLase applications to talk to each other via the JACK server
@@ -82,4 +83,5 @@ And finally activate this configuration:
  1. Click the "Activate" button
 
 That's it! When you are done the results should look similar to these:
-![qjackctl patchbay window populated](tbd)
+
+![qjackctl patchbay window populated](http://macpod.net/stuff/openlase/images/qjackctl_patchbay_setup.png)
