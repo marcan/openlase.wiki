@@ -9,7 +9,7 @@ The following are needed to download the code:
 
 The following are needed to get cmake to finish:
 
-`sudo apt-get install cmake gcc libjack-jackd2-dev python libqt4-dev libavcodec-dev ffmpeg libswscale-dev freeglut3-dev libasound2-dev libncurses5-dev yasm python-dev cython libxmu-dev libxi-dev`
+`sudo apt-get install cmake gcc build-essential libjack-jackd2-dev python libqt4-dev libavcodec-dev ffmpeg libswscale-dev freeglut3-dev libasound2-dev libncurses5-dev yasm python-dev cython libxmu-dev libxi-dev`
 
 
 The following are needed to allow everything to compile.. hmm looks like the cmake scripts should be updated to look for these dependencies:
